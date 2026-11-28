@@ -120,7 +120,7 @@
                 "open_issues": 256,
                 "owner": "nativefier",
                 "repo": "nativefier",
-                "stars": 35190,
+                "stars": 35188,
                 "topics": [
                   "desktop-application",
                   "electron",
@@ -196,7 +196,7 @@
                 "open_issues": 19,
                 "owner": "dimtpap",
                 "repo": "obs-pipewire-audio-capture",
-                "stars": 859,
+                "stars": 860,
                 "topics": [
                   "audio",
                   "linux",
@@ -272,10 +272,10 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2026-11-27T07:25:37Z",
-                    "open_issues": 15,
+                    "open_issues": 18,
                     "owner": "keylase",
                     "repo": "nvidia-patch",
-                    "stars": 4907,
+                    "stars": 4909,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:38:52.524Z"
@@ -392,11 +392,11 @@
                     "id": 59211222,
                     "language": "C++",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-11-27T22:56:08Z",
+                    "last_commit": "2026-11-28T20:17:58Z",
                     "open_issues": 97,
                     "owner": "WarmUpTill",
                     "repo": "SceneSwitcher",
-                    "stars": 1625,
+                    "stars": 1629,
                     "topics": [
                       "obs-studio"
                     ]
@@ -419,7 +419,7 @@
                     "open_issues": 123,
                     "owner": "exeldro",
                     "repo": "obs-move-transition",
-                    "stars": 949,
+                    "stars": 950,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:38:52.524Z"
@@ -487,7 +487,7 @@
                     "open_issues": 1,
                     "owner": "fzwoch",
                     "repo": "obs-teleport",
-                    "stars": 653,
+                    "stars": 654,
                     "topics": [
                       "ndi",
                       "obs",
@@ -791,7 +791,7 @@
                     "language": "CMake",
                     "license": "GPL-2.0",
                     "last_commit": "2025-06-15T01:15:16Z",
-                    "open_issues": 18,
+                    "open_issues": 19,
                     "owner": "cg2121",
                     "repo": "obs-soundboard",
                     "stars": 99,
@@ -878,7 +878,7 @@
                     "open_issues": 14,
                     "owner": "norihiro",
                     "repo": "obs-text-pthread",
-                    "stars": 74,
+                    "stars": 75,
                     "topics": [
                       "obs-studio",
                       "obs-studio-plugin"
@@ -1133,11 +1133,11 @@
                 "id": 125098880,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:53:47Z",
-                "open_issues": 5287,
+                "last_commit": "2026-11-28T21:45:49Z",
+                "open_issues": 5289,
                 "owner": "ValveSoftware",
                 "repo": "Proton",
-                "stars": 33383,
+                "stars": 33386,
                 "topics": [
                   "proton"
                 ]
@@ -1157,10 +1157,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-19T13:35:42Z",
-                "open_issues": 78,
+                "open_issues": 80,
                 "owner": "DavidoTek",
                 "repo": "ProtonUp-Qt",
-                "stars": 2085,
+                "stars": 2087,
                 "topics": [
                   "automation",
                   "linux",
@@ -1199,7 +1199,7 @@
                 "open_issues": 272,
                 "owner": "tkashkin",
                 "repo": "GameHub",
-                "stars": 2897,
+                "stars": 2898,
                 "topics": [
                   "elementary",
                   "elementary-apps",
@@ -1240,7 +1240,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T03:50:16Z",
-                "open_issues": 158,
+                "open_issues": 160,
                 "owner": "bsnes-emu",
                 "repo": "bsnes",
                 "stars": 2026,
@@ -1303,10 +1303,10 @@
                 "language": "C++",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-27T13:19:44Z",
-                "open_issues": 329,
+                "open_issues": 330,
                 "owner": "flyinghead",
                 "repo": "flycast",
-                "stars": 2684,
+                "stars": 2685,
                 "topics": [
                   "emulation",
                   "emulator",
@@ -1332,7 +1332,7 @@
                 "open_issues": 325,
                 "owner": "xenia-project",
                 "repo": "xenia",
-                "stars": 9870,
+                "stars": 9869,
                 "topics": [
                   "c-plus-plus",
                   "cpp",
@@ -1369,10 +1369,10 @@
                     "language": "C",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-23T21:59:56Z",
-                    "open_issues": 702,
+                    "open_issues": 705,
                     "owner": "NVIDIA",
                     "repo": "open-gpu-kernel-modules",
-                    "stars": 17650,
+                    "stars": 17655,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:38:52.524Z"
@@ -1446,7 +1446,7 @@
                     "language": "Python",
                     "license": "GPL-2.0",
                     "last_commit": "2026-11-22T14:27:57Z",
-                    "open_issues": 239,
+                    "open_issues": 240,
                     "owner": "libratbag",
                     "repo": "piper",
                     "stars": 6085,
@@ -1466,11 +1466,11 @@
                     "id": 236648333,
                     "language": "C",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T18:53:08Z",
+                    "last_commit": "2026-11-28T21:05:52Z",
                     "open_issues": 349,
                     "owner": "flightlessmango",
                     "repo": "MangoHud",
-                    "stars": 9282,
+                    "stars": 9283,
                     "topics": [
                       "benchmarking",
                       "hud",
@@ -1494,11 +1494,11 @@
                     "id": 485818631,
                     "language": "Pascal",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T03:59:40Z",
+                    "last_commit": "2026-11-28T20:09:15Z",
                     "open_issues": 96,
                     "owner": "benjamimgois",
                     "repo": "goverlay",
-                    "stars": 1633,
+                    "stars": 1635,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:38:52.524Z"
@@ -1576,10 +1576,10 @@
                 "language": "Shell",
                 "license": null,
                 "last_commit": "2026-10-06T00:14:16Z",
-                "open_issues": 550,
+                "open_issues": 552,
                 "owner": "ValveSoftware",
                 "repo": "SteamVR-for-Linux",
-                "stars": 1157,
+                "stars": 1160,
                 "topics": [
                   "linux",
                   "steamvr",
@@ -1696,10 +1696,10 @@
             "language": "Python",
             "license": "GPL-3.0",
             "last_commit": "2026-11-15T23:09:57Z",
-            "open_issues": 995,
+            "open_issues": 996,
             "owner": "waydroid",
             "repo": "waydroid",
-            "stars": 12611,
+            "stars": 12612,
             "topics": [
               "android",
               "linux"
@@ -1720,10 +1720,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T20:25:25Z",
-            "open_issues": 2965,
+            "open_issues": 2966,
             "owner": "Genymobile",
             "repo": "scrcpy",
-            "stars": 155944,
+            "stars": 156017,
             "topics": [
               "android",
               "c",
@@ -1760,7 +1760,7 @@
             "open_issues": 154,
             "owner": "robbert-vdh",
             "repo": "yabridge",
-            "stars": 4274,
+            "stars": 4278,
             "topics": [
               "clap",
               "linux",
@@ -1789,8 +1789,8 @@
             "id": 286818960,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T23:36:16Z",
-            "open_issues": 55,
+            "last_commit": "2026-11-28T04:50:56Z",
+            "open_issues": 60,
             "owner": "openshift",
             "repo": "sandboxed-containers-operator",
             "stars": 53,
@@ -1810,8 +1810,8 @@
             "id": 148682741,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:40:15Z",
-            "open_issues": 33,
+            "last_commit": "2026-11-28T05:06:47Z",
+            "open_issues": 35,
             "owner": "openshift",
             "repo": "hive",
             "stars": 276,
@@ -1861,10 +1861,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T18:18:46Z",
-            "open_issues": 107,
+            "open_issues": 109,
             "owner": "k3s-io",
             "repo": "k3s",
-            "stars": 34547,
+            "stars": 34558,
             "topics": [
               "k8s",
               "kubernetes"
@@ -1963,7 +1963,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10016,
+                "stars": 10015,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:52.524Z"
@@ -2039,7 +2039,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11911,
+                "stars": 11910,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -2062,7 +2062,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1848,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11227,
@@ -2094,7 +2094,7 @@
                 "open_issues": 788,
                 "owner": "NVIDIA",
                 "repo": "cuml",
-                "stars": 5330,
+                "stars": 5329,
                 "topics": [
                   "cuda",
                   "gpu",
@@ -2188,7 +2188,7 @@
                 "open_issues": 781,
                 "owner": "microsoft",
                 "repo": "AirSim",
-                "stars": 18639,
+                "stars": 18637,
                 "topics": [
                   "ai",
                   "airsim",
@@ -2223,11 +2223,11 @@
                 "id": 95114723,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T21:19:25Z",
+                "last_commit": "2026-11-28T21:17:25Z",
                 "open_issues": 513,
                 "owner": "nasa",
                 "repo": "fprime",
-                "stars": 11905,
+                "stars": 11903,
                 "topics": [
                   "components",
                   "cpp",
@@ -2287,11 +2287,11 @@
                 "id": 28635894,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T16:10:06Z",
+                "last_commit": "2026-11-28T02:47:56Z",
                 "open_issues": 29,
                 "owner": "alicevision",
                 "repo": "AliceVision",
-                "stars": 3543,
+                "stars": 3544,
                 "topics": [
                   "3d-computer-vision",
                   "3d-reconstruction",
@@ -2322,11 +2322,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:47:58Z",
-                "open_issues": 989,
+                "last_commit": "2026-11-28T20:03:35Z",
+                "open_issues": 976,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14719,
+                "stars": 14724,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -2519,7 +2519,7 @@
                 "open_issues": 10,
                 "owner": "SELinuxProject",
                 "repo": "selinux",
-                "stars": 1684,
+                "stars": 1685,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:52.524Z"
@@ -2669,7 +2669,7 @@
                 "open_issues": 117,
                 "owner": "xmendez",
                 "repo": "wfuzz",
-                "stars": 6610,
+                "stars": 6611,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:52.524Z"
@@ -2732,7 +2732,7 @@
                 "open_issues": 0,
                 "owner": "tink-crypto",
                 "repo": "tink",
-                "stars": 13526,
+                "stars": 13525,
                 "topics": [
                   "cpp",
                   "crypto",
@@ -2772,7 +2772,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T15:08:09Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "OpenMined",
                 "repo": "PySyft",
                 "stars": 10064,
@@ -2826,8 +2826,8 @@
                 "id": 161556784,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T12:59:19Z",
-                "open_issues": 292,
+                "last_commit": "2026-11-28T19:56:38Z",
+                "open_issues": 294,
                 "owner": "google-parfait",
                 "repo": "tensorflow-federated",
                 "stars": 2453,
@@ -2930,7 +2930,7 @@
                 "open_issues": 7,
                 "owner": "skorch-dev",
                 "repo": "skorch",
-                "stars": 6184,
+                "stars": 6185,
                 "topics": [
                   "huggingface",
                   "machine-learning",
@@ -3073,11 +3073,11 @@
                 "id": 109145553,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:14:33Z",
-                "open_issues": 1017,
+                "last_commit": "2026-11-28T03:47:59Z",
+                "open_issues": 1024,
                 "owner": "podman-container-tools",
                 "repo": "podman",
-                "stars": 33411,
+                "stars": 33416,
                 "topics": [
                   "containers",
                   "docker",
@@ -3142,11 +3142,11 @@
                 "id": 184341774,
                 "language": "Rust",
                 "license": null,
-                "last_commit": "2026-11-28T00:11:52Z",
-                "open_issues": 203,
+                "last_commit": "2026-11-28T11:19:58Z",
+                "open_issues": 201,
                 "owner": "cloud-hypervisor",
                 "repo": "cloud-hypervisor",
-                "stars": 6592,
+                "stars": 6594,
                 "topics": [
                   "cloud-workloads",
                   "kvm",
@@ -3169,10 +3169,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T18:18:46Z",
-                "open_issues": 107,
+                "open_issues": 109,
                 "owner": "k3s-io",
                 "repo": "k3s",
-                "stars": 34547,
+                "stars": 34558,
                 "topics": [
                   "k8s",
                   "kubernetes"
@@ -3192,8 +3192,8 @@
                 "id": 148682741,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T04:40:15Z",
-                "open_issues": 33,
+                "last_commit": "2026-11-28T05:06:47Z",
+                "open_issues": 35,
                 "owner": "openshift",
                 "repo": "hive",
                 "stars": 276,
@@ -3213,8 +3213,8 @@
                 "id": 286818960,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T23:36:16Z",
-                "open_issues": 55,
+                "last_commit": "2026-11-28T04:50:56Z",
+                "open_issues": 60,
                 "owner": "openshift",
                 "repo": "sandboxed-containers-operator",
                 "stars": 53,
@@ -3380,7 +3380,7 @@
                 "open_issues": 34,
                 "owner": "Netflix",
                 "repo": "chaosmonkey",
-                "stars": 17274,
+                "stars": 17277,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:52.524Z"
@@ -3401,7 +3401,7 @@
                 "open_issues": 135,
                 "owner": "restify",
                 "repo": "node-restify",
-                "stars": 10693,
+                "stars": 10692,
                 "topics": [
                   "rest-api",
                   "restify",
@@ -3435,11 +3435,11 @@
                 "id": 31792824,
                 "language": "Dart",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T21:18:26Z",
-                "open_issues": 13677,
+                "last_commit": "2026-11-28T00:53:00Z",
+                "open_issues": 13689,
                 "owner": "flutter",
                 "repo": "flutter",
-                "stars": 181537,
+                "stars": 181373,
                 "topics": [
                   "android",
                   "app-framework",
@@ -3487,7 +3487,7 @@
                 "open_issues": 421,
                 "owner": "alibaba",
                 "repo": "flutter_boost",
-                "stars": 7192,
+                "stars": 7191,
                 "topics": [
                   "android",
                   "dart",
@@ -3515,7 +3515,7 @@
                 "open_issues": 65,
                 "owner": "go-flutter-desktop",
                 "repo": "go-flutter",
-                "stars": 5931,
+                "stars": 5930,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -3609,7 +3609,7 @@
                 "open_issues": 4,
                 "owner": "xen-project",
                 "repo": "xen",
-                "stars": 864,
+                "stars": 865,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:52.524Z"
@@ -3630,7 +3630,7 @@
                 "open_issues": 328,
                 "owner": "ganeti",
                 "repo": "ganeti",
-                "stars": 590,
+                "stars": 589,
                 "topics": [
                   "haskell",
                   "kvm",
@@ -3695,7 +3695,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:12:19.046Z",
+    "last_updated": "2026-11-28T22:34:22.826Z",
     "original_repository_info": {
       "archived": false,
       "description": "Pop!_OS Guide. Pop!_OS is an Operating System developed by System76.",
